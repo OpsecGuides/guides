@@ -4,6 +4,8 @@ Thank you for helping improve this guide library.
 
 This file explains how to contribute new guides and updates in a way that keeps the collection clear, practical, and useful.
 
+Before drafting, read [template.md](./template.md). It is the copy-ready starting point for new guides and shows the structure, tone, and level of detail contributors should aim for.
+
 ## Basic Contribution Flow
 
 Use the standard GitHub fork-and-pull-request workflow:
@@ -26,11 +28,12 @@ If you are making a larger contribution, it helps to explain:
 
 Before drafting a new guide:
 
-1. Read a few nearby guides in the same section so your writing matches the tone and depth already in the library.
-2. Check whether the topic already exists.
-3. Pick one clear problem to solve.
-4. Decide who the guide is for.
-5. Decide what the reader should be able to do differently after reading it.
+1. Read [template.md](./template.md).
+2. Read a few nearby guides in the same section so your writing matches the tone and depth already in the library.
+3. Check whether the topic already exists.
+4. Pick one clear problem to solve.
+5. Decide who the guide is for.
+6. Decide what the reader should be able to do differently after reading it.
 
 Good contributions usually improve one topic clearly instead of trying to cover three loosely related issues at once.
 
@@ -84,6 +87,8 @@ That means a strong guide should usually include:
 - concrete steps
 - verification guidance
 - common mistakes, tradeoffs, or rollback notes
+
+If you are unsure how to structure a new page, start by copying [template.md](./template.md) into the right section folder and then edit it into a real guide.
 
 ## Write For Real People
 
